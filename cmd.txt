@@ -1,0 +1,2 @@
+source ~/venvs/ai-learning/.venv/bin/activate
+cd /mnt/f/ai-learning
